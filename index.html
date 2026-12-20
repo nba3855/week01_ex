@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日光咖啡</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="shop">
+        <header>
+            <div class="logo">日光咖啡</div>
+            <nav aria-label="主要導覽">
+                <a href="#menu">菜單</a>
+                <a href="#features">關於我們</a>
+                <a href="#visit">怎麼走</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero-row">
+                <div class="hero-text">
+                    <h1>在巷子轉角，<br>喝一杯慢慢來的咖啡</h1>
+                    <p>自家烘焙的豆子、每天現烤的甜點，還有靠窗的安靜座位。不趕時間的話，坐下來待一個下午吧。</p>
+                    <div class="cta">
+                        <a class="primary" href="#menu">看今日菜單</a>
+                        <a class="ghost" href="#visit">怎麼走</a>
+                    </div>
+                </div>
+                <figure>
+                    <svg width="170" height="150" viewBox="0 0 170 150" role="img" aria-label="一杯熱咖啡的插圖">
+                        <circle cx="85" cy="72" r="66" fill="#f7e3c2" />
+                        <path d="M48 62 h64 l-7 52 a8 8 0 0 1 -8 7 H63 a8 8 0 0 1 -8 -7 Z" fill="#8a4b1f" />
+                        <path d="M112 72 q26 4 20 22 q-5 15 -26 13" fill="none" stroke="#8a4b1f" stroke-width="8"
+                            stroke-linecap="round" />
+                        <ellipse cx="80" cy="62" rx="32" ry="7" fill="#5d3013" />
+                        <path d="M66 44 q6 -8 0 -16 M86 44 q6 -8 0 -16" fill="none" stroke="#e8a33d" stroke-width="5"
+                            stroke-linecap="round" />
+                        <ellipse cx="80" cy="132" rx="46" ry="6" fill="#efdfc9" />
+                    </svg>
+                    <figcaption>店裡的招牌手沖，圖說用 figcaption</figcaption>
+                </figure>
+            </section>
+
+            <section class="cards" id="features" aria-label="店內特色">
+                <article class="card">
+                    <div class="price">NT$ 140 起</div>
+                    <h3>手沖單品</h3>
+                    <p>每週換一款豆子，從淺焙的花香到深焙的巧克力尾韻，慢慢喝出差別。</p>
+                </article>
+                <article class="card">
+                    <div class="price">每週三烘焙</div>
+                    <h3>自家烘焙</h3>
+                    <p>豆子在店裡小批量烘焙，架上也買得到整包，回家自己沖。</p>
+                </article>
+                <article class="card">
+                    <div class="price">附插座與 Wi-Fi</div>
+                    <h3>安靜座位</h3>
+                    <p>靠窗一排單人座，適合帶筆電來工作，或只帶一本書。</p>
+                </article>
+            </section>
+            <section class="menu" id="menu" aria-labelledby="menuTitle">
+                <h2 id="menuTitle">今日菜單</h2>
+                <p class="menu-sub">一份清單就是一組同類項目，菜單、導覽、步驟都適合用清單寫。</p>
+                <ul>
+                    <li><span>手沖單品 <span class="item-note">本週豆：衣索比亞日曬</span></span>
+                        <span class="item-price">NT$ 140</span>
+                    </li>
+                    <li><span>拿鐵 <span class="item-note">可換燕麥奶</span></span>
+                        <span class="item-price">NT$ 130</span>
+                    </li>
+                    <li><span>巴斯克乳酪蛋糕 <span class="item-note">每日限量</span></span>
+                        <span class="item-price">NT$ 120</span>
+                    </li>
+                    <li><span>肉桂捲 <span class="item-note">現烤出爐</span></span>
+                        <span class="item-price">NT$ 95</span>
+                    </li>
+                </ul>
+            </section>
+        </main>
+
+        <footer id="visit">
+            <span>日光咖啡</span>
+            <span>週二至週日 9:00–18:00</span>
+        </footer>
+    </div>
+</body>
+
+</html>
